@@ -25,6 +25,34 @@ Built as a portfolio project, BorrowHub focuses on maintainable backend architec
 - Protected frontend routes and authenticated API requests.
 - Backend and frontend automated tests.
 
+
+## Screenshots
+
+### Home Page
+
+Browse available items and discover items shared by the community.
+
+![Home Page](docs/screenshots/home.png)
+
+### Item Details
+
+View item information, images, ratings and booking options.
+
+![Item Details](docs/screenshots/item-details.png)
+
+### My Bookings
+
+Manage borrowing and lending requests.
+
+![My Bookings](docs/screenshots/bookings.png)
+
+### User Profile
+
+View and manage personal profile information.
+
+![User Profile](docs/screenshots/profile.png)
+
+
 ## Technology Stack
 
 | Layer | Technologies |
