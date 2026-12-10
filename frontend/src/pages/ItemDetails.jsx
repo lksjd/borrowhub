@@ -99,7 +99,7 @@ export default function ItemDetails() {
 
         <span className="status">{item.status}</span>
 
-        <p>{item.description}</p>
+        <p>Description: {item.description}</p>
 
         <p>City: {item.city}</p>
         <p>Condition: {item.condition}</p>
